@@ -11,9 +11,9 @@ namespace NHSTest.Controllers
 
         private static readonly List<Patient> Patients = new List<Patient>
         {
-            new Patient { Id = 1, NHSNumber = "1234567890", Name = "John Doe", DateOfBirth
+            new Patient { Id = 1, NHSNumber = "1234567890", Name = "Hisham", DateOfBirth
                 = new DateTime(1980, 5, 12), GPPractice = "Newcastle Clinic" },
-            new Patient { Id = 2, NHSNumber = "9876543210", Name = "Jane Smith",
+            new Patient { Id = 2, NHSNumber = "9876543210", Name = "Nasr",
                 DateOfBirth = new DateTime(1992, 3, 22), GPPractice = "Gateshead Health Centre" }
         };
 
