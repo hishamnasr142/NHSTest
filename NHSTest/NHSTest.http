@@ -1,0 +1,6 @@
+@NHSTest_HostAddress = http://localhost:5044
+
+GET {{NHSTest_HostAddress}}/Api/
+Accept: application/json
+
+###
